@@ -130,6 +130,7 @@ actually at the game. Launched during the 2026 World Cup window. Live on both st
 
 **Merged**
 
+- **Evolution API** `evolution-api` — guard non-string mimetype before image check in Meta integration · [#2691](https://github.com/evolution-foundation/evolution-api/pull/2691) · <img src="./assets/merged.svg" height="20" align="middle" alt="merged" />
 - **Storyblok** `monoblok` — CLI fix: `create` no longer splits project paths that contain spaces · [#844](https://github.com/storyblok/monoblok/pull/844) · <img src="./assets/merged.svg" height="20" align="middle" alt="merged" />
 - **Storyblok** `monoblok` — CLI fix: TypeScript/JSON compiler-options loading via jiti · [#760](https://github.com/storyblok/monoblok/pull/760) · <img src="./assets/merged.svg" height="20" align="middle" alt="merged" />
 - **Kodus** `kodus-ai` — corrected the documented PR file limit from 200 to 2,000 · [#1807](https://github.com/kodustech/kodus-ai/pull/1807) · <img src="./assets/merged.svg" height="20" align="middle" alt="merged" />
@@ -148,7 +149,6 @@ actually at the game. Launched during the 2026 World Cup window. Live on both st
 - **Nature Conservancy** `animl-frontend` — fixed a cross-user state leak on sign-out in a wildlife camera-trap platform · [#489](https://github.com/tnc-ca-geo/animl-frontend/pull/489) · <img src="./assets/open.svg" height="20" align="middle" alt="open" />
 - **Dynatrace** `backstage-plugin` — fixed a config schema bug that blocked app startup, with regression tests · [#432](https://github.com/Dynatrace/backstage-plugin/pull/432) · <img src="./assets/open.svg" height="20" align="middle" alt="open" />
 - **VTEX** `faststore` — copy image and PWA manifest assets from public/ to build · [#3451](https://github.com/vtex/faststore/pull/3451) · <img src="./assets/open.svg" height="20" align="middle" alt="open" />
-- **Evolution API** `evolution-api` — guard non-string mimetype before image check in Meta integration · [#2691](https://github.com/evolution-foundation/evolution-api/pull/2691) · <img src="./assets/open.svg" height="20" align="middle" alt="open" />
 
 <!-- oss:end -->
 
