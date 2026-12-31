@@ -180,7 +180,7 @@ const images = {
 <g class="bh"><image href="${art('sticker')}" x="352" y="20" width="176" height="176"/></g><g font-family="${SYS}">${T(440, 306, 'Matheus Martinho', 92, ink, { w: 700, a: 'middle', ls: -4.2 })}${T(440, 366, 'I take ideas off the page.', 34, mut, { w: 500, a: 'middle', ls: -.6 })}</g>`);
   },
   work() {
-    return svg(880, 776, 'A receipt coming out of a printer, one line per step of my journey: Greenpeace 2016, Mackenzie 2018, IT support 2021, Canada 2022, solo builds 2024, Ushuaia 2025, The Pitch 2026. Total: Varejo Consolidado, contract software engineer since October 2026. Expo, C#, .NET and Vue.', `${receipt('br', 24, 14, .74)}<g font-family="${SYS}">${T(486, 340, 'Varejo', 62, ink, { w: 700, ls: -2.4 })}${T(486, 404, 'Consolidado', 62, ink, { w: 700, ls: -2.4 })}${T(488, 458, 'Contract software engineer,', 25, mut)}${T(488, 492, 'since October 2026.', 25, mut)}</g>`);
+    return svg(880, 592, 'A receipt coming out of a printer, one line per step of my journey: Greenpeace 2016, Mackenzie 2018, IT support 2021, Canada 2022, solo builds 2024, Ushuaia 2025, The Pitch 2026. Total: Varejo Consolidado, contract software engineer since October 2026. Expo, C#, .NET and Vue.', `${receipt('br', 40, 12, .56)}<g font-family="${SYS}">${T(432, 256, 'Varejo', 62, ink, { w: 700, ls: -2.4 })}${T(432, 320, 'Consolidado', 62, ink, { w: 700, ls: -2.4 })}${T(434, 374, 'Contract software engineer,', 25, mut)}${T(434, 408, 'since October 2026.', 25, mut)}</g>`);
   },
   stack() {
     const g = [['Every day', ['C#, .NET, Vue,', 'TypeScript, React Native']], ['Also', ['Node, Expo,', 'PostgreSQL, Supabase']], ['Copilot', ['Claude']]];
