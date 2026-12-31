@@ -1,4 +1,4 @@
-// Syncs assets/oss.json (and the "Every PR, with links" list in README.md) from
+// Syncs assets/oss.json (and the "Every pull request, with links" list in README.md) from
 // the GitHub search API: every pull request I opened in someone else's repo.
 //
 // The API owns the facts (which PRs exist, open or merged). assets/oss-curated.json
@@ -7,7 +7,7 @@
 // uses its own title, cleaned up. Closed-without-merge PRs are left out.
 //
 // Zero dependencies. Runs in a GitHub Action with the built-in GITHUB_TOKEN.
-// Then: node .github/scripts/oss-board.js renders the board from assets/oss.json.
+// Then: node .github/scripts/readme.js draws the image from assets/oss.json.
 
 const fs = require("fs");
 const path = require("path");
@@ -76,12 +76,10 @@ function toEntry(item) {
 }
 
 function readmeList(entries) {
-  const line = (e) =>
-    `- **${e.org}** \`${e.repo}\` — ${e._readme} · [${e.pr}](${e.url}) · ` +
-    `<img src="./assets/${e.status}.svg" height="20" align="middle" alt="${e.status}" />`;
+  const line = (e) => `- **${e.org}** ${e._readme} ([${e.pr}](${e.url}))`;
   const merged = entries.filter((e) => e.status === "merged").map(line);
   const open = entries.filter((e) => e.status === "open").map(line);
-  return [START, "", "**Merged**", "", ...merged, "", "**Open**", "", ...open, "", END].join("\n");
+  return [START, "", "**Merged**", "", ...merged, "", "**In review**", "", ...open, "", END].join("\n");
 }
 
 async function main() {

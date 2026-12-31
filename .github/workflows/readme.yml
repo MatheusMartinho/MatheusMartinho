@@ -1,0 +1,56 @@
+name: readme
+
+on:
+  schedule:
+    # Contributions, pull requests and app numbers change elsewhere, which cannot
+    # trigger this workflow, so poll every two hours.
+    - cron: "11 */2 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/scripts/**"
+      - ".github/art/**"
+      - ".github/workflows/readme.yml"
+      - "assets/oss-curated.json"
+
+permissions:
+  contents: write
+
+concurrency: readme
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Sync the pull requests from GitHub search
+        # a search hiccup should not hold back the other images
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_LOGIN: ${{ github.repository_owner }}
+        run: node .github/scripts/oss-sync.js
+
+      - name: Refresh the numbers and draw the images
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # optional: keeps private contributions counted even if the profile ever hides them
+          GH_PAT: ${{ secrets.GH_PAT }}
+          GH_LOGIN: ${{ github.repository_owner }}
+        run: node .github/scripts/readme.js --fetch
+
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets README.md
+          git diff --cached --quiet && echo "no change" && exit 0
+          git commit -m "chore: refresh readme"
+          git pull --rebase origin main
+          git push

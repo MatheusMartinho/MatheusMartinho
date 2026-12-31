@@ -1,210 +1,98 @@
-<div align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MatheusMartinho/MatheusMartinho/main/assets/hero-dark.svg"><img src="https://raw.githubusercontent.com/MatheusMartinho/MatheusMartinho/main/assets/hero-light.svg" width="100%" alt="Matheus Martinho. I take ideas off the page."></picture>
 
-<br />
+I'm Matheus, a software engineer from São Paulo. I like owning the whole thing: the design, the app, the API, the database, and the support reply at 2am.
 
-# Matheus Martinho
+These days I work with Varejo Consolidado. On my own, I took [The Pitch](#my-own-app) from an empty repo to the App Store and Google Play in three and a half months.
 
-**Software Engineer working with Varejo Consolidado. I build products end-to-end, and fast.**
+I use AI every day. It types faster than me; I decide what stays.
 
-<sub><code>-23.5936, -46.7239</code> &nbsp;→&nbsp; <code>48.2082, 16.3738</code></sub>
-<br />
-<sub>São Paulo, Brazil &nbsp;·&nbsp; destination: Vienna</sub>
+<br>
 
-<br />
-<br />
+### Work
 
-<a href="#02--varejo-consolidado"><img src="./assets/tag-varejo.svg?v=2" width="362" alt="Software Engineer working with Varejo Consolidado as an independent contractor, since October 2026" /></a>
-&nbsp;
-<a href="#03--the-pitch"><img src="./assets/scarf-thepitch.svg" width="360" alt="On the side: The Pitch" /></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MatheusMartinho/MatheusMartinho/main/assets/work-dark.svg"><img src="https://raw.githubusercontent.com/MatheusMartinho/MatheusMartinho/main/assets/work-light.svg" width="100%" alt="A receipt being printed: contract software engineer with Varejo Consolidado since October 2026, working with C#, .NET and Vue. Status: still printing."></picture>
 
-</div>
+<br>
 
-<br />
+### My own app
 
----
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MatheusMartinho/MatheusMartinho/main/assets/pitch-dark.svg"><img src="https://raw.githubusercontent.com/MatheusMartinho/MatheusMartinho/main/assets/pitch-light.svg" width="100%" alt="The Pitch, my football app, live on the App Store and Google Play: three screens of the app above its current number of stadium check-ins, fans and predictions"></picture>
 
-<br />
+Three and a half months, one developer: product, design, React Native, Postgres, and a geofence that catches people checking in from the couch.
 
-## 01 — Who
+<a href="https://apps.apple.com/br/app/the-pitch/id6759470434"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MatheusMartinho/MatheusMartinho/main/assets/link-app-store-dark.svg"><img src="https://raw.githubusercontent.com/MatheusMartinho/MatheusMartinho/main/assets/link-app-store-light.svg" width="142" alt="The Pitch on the App Store"></picture></a>&nbsp;&nbsp;&nbsp;<a href="https://play.google.com/store/apps/details?id=com.matheusdev.thepitch"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MatheusMartinho/MatheusMartinho/main/assets/link-google-play-dark.svg"><img src="https://raw.githubusercontent.com/MatheusMartinho/MatheusMartinho/main/assets/link-google-play-light.svg" width="162" alt="The Pitch on Google Play"></picture></a>
 
-Developer from Brazil. I started in Computer Science back home and finished
-my studies in Vancouver, on the web development side. I've kept learning by
-shipping ever since. I design, code, and launch the whole thing: from database
-schema to App Store screenshot.
+<br>
 
-I work with AI the way a pilot works with instruments: I make the calls, it
-handles the throughput. That workflow let me build and launch a full social
-app solo in months, not years.
+### Stack
 
-When I'm not shipping: chess, astronomy, wildlife photography, and long runs
-around São Paulo.
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MatheusMartinho/MatheusMartinho/main/assets/stack-dark.svg"><img src="https://raw.githubusercontent.com/MatheusMartinho/MatheusMartinho/main/assets/stack-light.svg" width="100%" alt="Every day: C#, .NET, Vue, TypeScript, React Native. Also: Node, Expo, PostgreSQL, Supabase. Copilot: Claude."></picture>
 
-<br />
+<br>
 
-## 02 — Varejo Consolidado
+### The long way round
 
-Since October 2026 I've been working with **Varejo Consolidado** as an independent
-contractor (PJ), remote from São Paulo. My day to day there is C#, .NET and Vue.js.
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MatheusMartinho/MatheusMartinho/main/assets/road-dark.svg"><img src="https://raw.githubusercontent.com/MatheusMartinho/MatheusMartinho/main/assets/road-light.svg" width="100%" alt="Three years in Canada, then a backpack. A hiker walks from São Paulo to Vancouver, Jasper, Puerto Varas and Ushuaia, and keeps going towards Vienna."></picture>
 
-<div align="center">
-<br />
+I lived in Canada for three years. First Vancouver, in a web development program where something usable had to go live every single week. Then seven months working at a chalet in Jasper, up in the Rockies. That's where my English comes from, and the habit of shipping weekly.
 
-<img src="./assets/varejo.svg?v=2" width="100%" alt="Software Engineer working with Varejo Consolidado as an independent contractor: a printed service order with the role, the client and the stack, next to how I work" />
+Later I put a backpack on. I worked the front desk of a hostel in Puerto Varas, which is tech support with a different name: someone arrives with a problem, in another language, and you solve it now. Then the road south, all the way to Ushuaia.
 
-</div>
+<br>
 
-<br />
+### Off the clock
 
-## 03 — The Pitch
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MatheusMartinho/MatheusMartinho/main/assets/clock-dark.svg"><img src="https://raw.githubusercontent.com/MatheusMartinho/MatheusMartinho/main/assets/clock-light.svg" width="100%" alt="Chess, opening with the knight. Sailing, when there is wind. Long runs around São Paulo. Photography in Jasper, at 30 below zero."></picture>
 
-My side project. **Stadium check-in for Brazilian football fans** — GPS-verified
-presence, live match data, predictions, rankings, and a social feed of who's
-actually at the game. Launched during the 2026 World Cup window. Live on both stores.
+Also a terrace football fan and a film nerd. Reading Jung's *Man and His Symbols*. Learning German for Vienna. It's going. Slowly.
 
-<div align="center">
-<br />
+<br>
 
-<a href="https://apps.apple.com/app/id6759470434"><img src="./assets/btn-appstore.svg" width="340" alt="Download The Pitch on the App Store" /></a>
-&nbsp;&nbsp;
-<a href="https://play.google.com/store/apps/details?id=com.matheusdev.thepitch"><img src="./assets/btn-googleplay.svg" width="340" alt="Get The Pitch on Google Play" /></a>
+### Open source
 
-<br />
-<br />
+Fixes for projects I use and admire.
 
-<img src="https://bykbcrhrxubcnmyrjmvh.supabase.co/functions/v1/public-stats?v=6" width="100%" alt="The Pitch — live stats" />
-
-</div>
-
-<br />
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MatheusMartinho/MatheusMartinho/main/assets/oss-dark.svg"><img src="https://raw.githubusercontent.com/MatheusMartinho/MatheusMartinho/main/assets/oss-light.svg" width="100%" alt="Projects that merged my pull requests, followed by the ones still reviewing them. The full list, with links, is right below."></picture>
 
 <details>
-<summary><b>Under the hood</b> — for the technically curious</summary>
-<br />
-
-- **Geofenced check-ins** — GPS verification against real stadium perimeters, built to resist spoofing
-- **Real-time everything** — live match data, standings and rankings streaming through Supabase Realtime
-- **Prediction engine** — pre-match predictions with a points economy and leaderboards
-- **Social layer** — feed of verified attendees, per-stadium and per-club communities
-- **Solo infrastructure** — RLS security model, connection pooling, image CDN, OTA updates via EAS, full observability with Sentry + PostHog
-
-</details>
-
-<br />
-
-## 04 — Stack
-
-<div align="center">
-<br />
-
-<img src="./assets/stack.svg?v=5" width="100%" alt="Tech stack as two star systems: client work with Varejo Consolidado (C#, .NET, Vue.js) and The Pitch (React Native, Expo, Supabase, Swift, PostgreSQL, NativeWind), sharing TypeScript and Node.js, with Claude Opus 5 and Claude Fable 5.1 orbiting both" />
-
-</div>
-
-<br />
-
-## 05 — Now
-
-<div align="center">
-<br />
-
-<img src="./assets/now.svg?v=2" width="100%" alt="Now: ramping up with Varejo Consolidado on C#, .NET and Vue.js; hardening The Pitch (security audit, geofence precision, performance under load); studying German, slowly but it's going; trying to break my 5K record before the year ends" />
-
-</div>
-
-<br />
-
-## 06 — Open Source
-
-<div align="center">
-<br />
-
-<img src="./assets/oss-board.svg" width="100%" alt="Open source departures board — every pull request, its destination repo and status" />
-
-</div>
-
-<details>
-<summary><b>Every PR, with links</b></summary>
-<br />
+<summary><b>Every pull request, with links</b></summary>
+<br>
 
 <!-- oss:start -->
 
 **Merged**
 
-- **Evolution API** `evolution-api` — guard non-string mimetype before image check in Meta integration · [#2691](https://github.com/evolution-foundation/evolution-api/pull/2691) · <img src="./assets/merged.svg" height="20" align="middle" alt="merged" />
-- **Storyblok** `monoblok` — CLI fix: `create` no longer splits project paths that contain spaces · [#844](https://github.com/storyblok/monoblok/pull/844) · <img src="./assets/merged.svg" height="20" align="middle" alt="merged" />
-- **Storyblok** `monoblok` — CLI fix: TypeScript/JSON compiler-options loading via jiti · [#760](https://github.com/storyblok/monoblok/pull/760) · <img src="./assets/merged.svg" height="20" align="middle" alt="merged" />
-- **Kodus** `kodus-ai` — corrected the documented PR file limit from 200 to 2,000 · [#1807](https://github.com/kodustech/kodus-ai/pull/1807) · <img src="./assets/merged.svg" height="20" align="middle" alt="merged" />
-- **Open Food Facts** `explorer` — restored 59 message keys used in code but missing from `en.json` · [#1855](https://github.com/openfoodfacts/openfoodfacts-explorer/pull/1855) · <img src="./assets/merged.svg" height="20" align="middle" alt="merged" />
-- **Backstage** `community-plugins` — New Frontend System support for the Jaeger plugin · [#10330](https://github.com/backstage/community-plugins/pull/10330) · <img src="./assets/merged.svg" height="20" align="middle" alt="merged" />
-- **Open Food Facts** `explorer` — Svelte UI + i18n fix in compare mode · [#1777](https://github.com/openfoodfacts/openfoodfacts-explorer/pull/1777) · <img src="./assets/merged.svg" height="20" align="middle" alt="merged" />
-- **Kodus** `kodus-ai` — fixed Bitbucket Data Center webhook payload parsing · [#1714](https://github.com/kodustech/kodus-ai/pull/1714) · <img src="./assets/merged.svg" height="20" align="middle" alt="merged" />
+- **Evolution API** guard non-string mimetype before image check in Meta integration ([#2691](https://github.com/evolution-foundation/evolution-api/pull/2691))
+- **Storyblok** CLI fix: `create` no longer splits project paths that contain spaces ([#844](https://github.com/storyblok/monoblok/pull/844))
+- **Storyblok** CLI fix: TypeScript/JSON compiler-options loading via jiti ([#760](https://github.com/storyblok/monoblok/pull/760))
+- **Kodus** corrected the documented PR file limit from 200 to 2,000 ([#1807](https://github.com/kodustech/kodus-ai/pull/1807))
+- **Open Food Facts** restored 59 message keys used in code but missing from `en.json` ([#1855](https://github.com/openfoodfacts/openfoodfacts-explorer/pull/1855))
+- **Backstage** New Frontend System support for the Jaeger plugin ([#10330](https://github.com/backstage/community-plugins/pull/10330))
+- **Open Food Facts** Svelte UI + i18n fix in compare mode ([#1777](https://github.com/openfoodfacts/openfoodfacts-explorer/pull/1777))
+- **Kodus** fixed Bitbucket Data Center webhook payload parsing ([#1714](https://github.com/kodustech/kodus-ai/pull/1714))
 
-**Open**
+**In review**
 
-- **Apple** `swift-configuration` — log when a file-based provider tolerates a missing file (draft, proposing the API shape) · [#225](https://github.com/apple/swift-configuration/pull/225) · <img src="./assets/open.svg" height="20" align="middle" alt="open" />
-- **Anthropic** `sandbox-runtime` — CLI writes refused operations to `--violations` and starts the filesystem monitor that sees them · [#586](https://github.com/anthropics/sandbox-runtime/pull/586) · <img src="./assets/open.svg" height="20" align="middle" alt="open" />
-- **Backstage** `backstage` — absolute URLs for README screenshots so they render off-repo · [#35220](https://github.com/backstage/backstage/pull/35220) · <img src="./assets/open.svg" height="20" align="middle" alt="open" />
-- **Excalidraw** `excalidraw` — re-enabled flip tests for curves outside min/max points · [#11897](https://github.com/excalidraw/excalidraw/pull/11897) · <img src="./assets/open.svg" height="20" align="middle" alt="open" />
-- **Nature Conservancy** `animl-frontend` — fixed a cross-user state leak on sign-out in a wildlife camera-trap platform · [#489](https://github.com/tnc-ca-geo/animl-frontend/pull/489) · <img src="./assets/open.svg" height="20" align="middle" alt="open" />
-- **Dynatrace** `backstage-plugin` — fixed a config schema bug that blocked app startup, with regression tests · [#432](https://github.com/Dynatrace/backstage-plugin/pull/432) · <img src="./assets/open.svg" height="20" align="middle" alt="open" />
-- **VTEX** `faststore` — copy image and PWA manifest assets from public/ to build · [#3451](https://github.com/vtex/faststore/pull/3451) · <img src="./assets/open.svg" height="20" align="middle" alt="open" />
+- **Apple** log when a file-based provider tolerates a missing file (draft, proposing the API shape) ([#225](https://github.com/apple/swift-configuration/pull/225))
+- **Anthropic** CLI writes refused operations to `--violations` and starts the filesystem monitor that sees them ([#586](https://github.com/anthropics/sandbox-runtime/pull/586))
+- **Backstage** absolute URLs for README screenshots so they render off-repo ([#35220](https://github.com/backstage/backstage/pull/35220))
+- **Excalidraw** re-enabled flip tests for curves outside min/max points ([#11897](https://github.com/excalidraw/excalidraw/pull/11897))
+- **Nature Conservancy** fixed a cross-user state leak on sign-out in a wildlife camera-trap platform ([#489](https://github.com/tnc-ca-geo/animl-frontend/pull/489))
+- **Dynatrace** fixed a config schema bug that blocked app startup, with regression tests ([#432](https://github.com/Dynatrace/backstage-plugin/pull/432))
+- **VTEX** copy image and PWA manifest assets from public/ to build ([#3451](https://github.com/vtex/faststore/pull/3451))
 
 <!-- oss:end -->
 
-<br />
-
 </details>
 
-<br />
+<br>
 
-## 07 — Activity
+### Last twelve months
 
-<div align="center">
-<br />
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MatheusMartinho/MatheusMartinho/main/assets/year-dark.svg"><img src="https://raw.githubusercontent.com/MatheusMartinho/MatheusMartinho/main/assets/year-light.svg" width="100%" alt="My GitHub contributions over the last twelve months, one bar per week"></picture>
 
-<img src="https://raw.githubusercontent.com/MatheusMartinho/MatheusMartinho/main/wakatime-card.svg?v=4" width="49%" alt="Coding activity tracked on WakaTime" />
-<img src="./assets/streak.svg" width="49%" alt="GitHub streak: current run of days with a contribution, longest run and total contributions" />
+<br>
 
-<br />
-<br />
+### Say hi
 
-<img src="./assets/constellation.svg" width="100%" alt="Contribution constellation: every contribution of the last 12 months drawn as a star" />
-
-<br />
-
-![A snake eating the contribution graph, square by square](https://raw.githubusercontent.com/MatheusMartinho/MatheusMartinho/output/github-snake-dark.svg)
-
-</div>
-
-<br />
-
-## 08 — Listening
-
-<div align="center">
-<br />
-
-[![Spotify: what I am listening to right now, or played last](https://novatorem-rho-six.vercel.app/api/spotify?background_color=0D1117&border_color=21262D)](https://open.spotify.com/user/matheusmouramartinho)
-
-</div>
-
-<br />
-
-## 09 — Contact
-
-<div align="center">
-<br />
-
-<a href="https://linkedin.com/in/matheus-moura-martinho-8630091b3"><img src="./assets/stamp-linkedin.svg" width="170" alt="LinkedIn: Matheus Moura Martinho" /></a>
-&nbsp;
-<a href="https://instagram.com/matmoura"><img src="./assets/stamp-instagram.svg" width="170" alt="Instagram: @matmoura" /></a>
-&nbsp;
-<a href="https://matheusmartinho.dev"><img src="./assets/stamp-portfolio.svg" width="170" alt="Portfolio: matheusmartinho.dev" /></a>
-&nbsp;
-<a href="mailto:matmouramartinho@gmail.com"><img src="./assets/stamp-email.svg" width="170" alt="Email: matmouramartinho@gmail.com" /></a>
-
-<br />
-<br />
-
-<sub><code>♞ f3</code> &nbsp;·&nbsp; built solo · shipped fast · still going</sub>
-
-</div>
+<a href="mailto:matmouramartinho@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MatheusMartinho/MatheusMartinho/main/assets/link-email-dark.svg"><img src="https://raw.githubusercontent.com/MatheusMartinho/MatheusMartinho/main/assets/link-email-light.svg" width="95" alt="Email"></picture></a>&nbsp;&nbsp;&nbsp;<a href="https://linkedin.com/in/matheus-moura-martinho-8630091b3"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MatheusMartinho/MatheusMartinho/main/assets/link-linkedin-dark.svg"><img src="https://raw.githubusercontent.com/MatheusMartinho/MatheusMartinho/main/assets/link-linkedin-light.svg" width="133" alt="LinkedIn"></picture></a>&nbsp;&nbsp;&nbsp;<a href="https://instagram.com/matmoura"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MatheusMartinho/MatheusMartinho/main/assets/link-instagram-dark.svg"><img src="https://raw.githubusercontent.com/MatheusMartinho/MatheusMartinho/main/assets/link-instagram-light.svg" width="144" alt="Instagram"></picture></a>&nbsp;&nbsp;&nbsp;<a href="https://matheusmartinho.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MatheusMartinho/MatheusMartinho/main/assets/link-site-dark.svg"><img src="https://raw.githubusercontent.com/MatheusMartinho/MatheusMartinho/main/assets/link-site-light.svg" width="70" alt="My site"></picture></a>
