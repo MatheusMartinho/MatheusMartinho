@@ -84,7 +84,7 @@ function barcode(txt, cx, y, h, n, ink) {
 // Everything here is measured in pixels of that art and scaled as one group.
 const STEPS = [['Greenpeace', 2016], ['Mackenzie', 2018], ['IT support', 2021], ['Canada', 2022], ['Solo builds', 2024], ['Ushuaia', 2025], ['The Pitch', 2026]];
 function receipt(id, x, y, k) {
-  const W = 423, H = 758, TIP = 7, L = 30, R = W - 30, fs = 18.4, ink = '#2b2024', up = s => String(s).toUpperCase();
+  const W = 423, H = 758, TIP = 7, L = 30, R = W - 30, fs = 23.5, ink = '#2b2024', up = s => String(s).toUpperCase();
   const t = (x, y, s, size, o = {}) => T(x, y, up(s), size, ink, { f: MONO, ls: +(size * .02).toFixed(2), ...o });
   const cut = y => `<path d="M${L} ${y}H${R}" stroke="${ink}" stroke-opacity=".55" stroke-dasharray="4 3"/>`;
   const adv = fs * .62, row = ([name, year], i) => {
@@ -114,10 +114,10 @@ function receipt(id, x, y, k) {
 <g transform="translate(${x} ${y}) scale(${k})"><image href="${art('printer')}" width="552" height="895" style="filter:drop-shadow(0 16px 20px rgba(0,0,0,.3))"/>
 <g transform="translate(68 237)"><g class="${id}s"><g mask="url(#${id}e)"><g class="${id}u"><image href="${art('printer-shadow')}" x="-68" width="552" height="658"/></g></g></g>
 <g style="filter:drop-shadow(0 7px 8px rgba(0,0,0,.24))"><g clip-path="url(#${id}m)"><g class="${id}p"><g clip-path="url(#${id}w)"><image href="${art('printer-paper')}" y="${H - 1214}" width="${W}" height="1214"/></g>
-${t(W / 2, 79, 'Journey receipt', 24.3, { w: 700, a: 'middle', ls: 1.9 })}${t(W / 2, 106, 'not a tax document', 14.4, { a: 'middle', x: ' opacity=".75"' })}
+${t(W / 2, 79, 'Journey receipt', 30, { w: 700, a: 'middle', ls: 1.9 })}${t(W / 2, 106, 'not a tax document', 18.5, { a: 'middle', x: ' opacity=".75"' })}
 ${cut(131)}${STEPS.map(row).join('')}${cut(437)}
-${t(L, 478, 'Total', fs)}${t(L, 514, 'Varejo Consolidado', 30.5, { w: 700, ls: 0 })}${t(L, 546, 'Expo · C# · .NET · Vue', fs)}${cut(573)}
-${barcode('NF3', W / 2, 608, 75, 2.6, ink)}${t(W / 2, 713, 'thank you, come again', 15.8, { a: 'middle' })}
+${t(L, 473, 'Total', fs)}${t(L, 511, 'Varejo Consolidado', 33, { w: 700, ls: 0 })}${t(L, 547, 'Expo · C# · .NET · Vue', fs)}${cut(573)}
+${barcode('NF3', W / 2, 608, 75, 2.6, ink)}${t(W / 2, 713, 'thank you, come again', 20.5, { a: 'middle' })}
 </g></g></g><g class="${id}s"><g clip-path="url(#${id}w)"><g class="${id}u"><g clip-path="url(#${id}m)"><rect width="${W}" height="40" fill="url(#${id}g)"/></g></g></g></g></g></g>`;
 }
 
@@ -180,7 +180,7 @@ const images = {
 <g class="bh"><image href="${art('sticker')}" x="352" y="20" width="176" height="176"/></g><g font-family="${SYS}">${T(440, 306, 'Matheus Martinho', 92, ink, { w: 700, a: 'middle', ls: -4.2 })}${T(440, 366, 'I take ideas off the page.', 34, mut, { w: 500, a: 'middle', ls: -.6 })}</g>`);
   },
   work() {
-    return svg(880, 510, 'A receipt coming out of a printer, one line per step of my journey: Greenpeace 2016, Mackenzie 2018, IT support 2021, Canada 2022, solo builds 2024, Ushuaia 2025, The Pitch 2026. Total: Varejo Consolidado, contract software engineer since October 2026. Expo, C#, .NET and Vue.', `${receipt('br', 48, 10, .48)}<g font-family="${SYS}">${T(404, 214, 'Varejo', 62, ink, { w: 700, ls: -2.4 })}${T(404, 278, 'Consolidado', 62, ink, { w: 700, ls: -2.4 })}${T(406, 332, 'Contract software engineer,', 25, mut)}${T(406, 366, 'since October 2026.', 25, mut)}</g>`);
+    return svg(880, 400, 'A receipt coming out of a printer, one line per step of my journey: Greenpeace 2016, Mackenzie 2018, IT support 2021, Canada 2022, solo builds 2024, Ushuaia 2025, The Pitch 2026. Total: Varejo Consolidado, contract software engineer since October 2026. Expo, C#, .NET and Vue.', `${receipt('br', 56, 8, .38)}<g font-family="${SYS}">${T(352, 158, 'Varejo', 62, ink, { w: 700, ls: -2.4 })}${T(352, 222, 'Consolidado', 62, ink, { w: 700, ls: -2.4 })}${T(354, 274, 'Contract software engineer,', 25, mut)}${T(354, 308, 'since October 2026.', 25, mut)}</g>`);
   },
   stack() {
     const g = [['Every day', ['C#, .NET, Vue,', 'TypeScript, React Native']], ['Also', ['Node, Expo,', 'PostgreSQL, Supabase']], ['Copilot', ['Claude']]];
@@ -223,7 +223,7 @@ let stats;
   if (process.argv.includes("--fetch")) await refresh();
   stats = readJson(STATS);
   const files = {
-    hero: images.hero(), work: images.work(), pitch: images.pitch(), stack: images.stack(), road: images.road(), clock: images.clock(), oss: images.oss(), year: images.year(),
+    hero: images.hero(), receipt: images.work(), pitch: images.pitch(), stack: images.stack(), road: images.road(), clock: images.clock(), oss: images.oss(), year: images.year(),
     "link-app-store": images.link("App Store", 139), "link-google-play": images.link("Google Play", 164),
     "link-email": images.link("Email", 82), "link-linkedin": images.link("LinkedIn", 128), "link-instagram": images.link("Instagram", 142), "link-site": images.link("Site", 51),
   };
