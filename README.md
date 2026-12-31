@@ -10,7 +10,7 @@ I use AI every day. It types faster than me; I decide what stays.
 
 ### Work
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MatheusMartinho/MatheusMartinho/main/assets/work-dark.svg"><img src="https://raw.githubusercontent.com/MatheusMartinho/MatheusMartinho/main/assets/work-light.svg" width="100%" alt="A receipt being printed: contract software engineer with Varejo Consolidado since October 2026, working with C#, .NET and Vue. Status: still printing."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MatheusMartinho/MatheusMartinho/main/assets/work-dark.svg"><img src="https://raw.githubusercontent.com/MatheusMartinho/MatheusMartinho/main/assets/work-light.svg" width="100%" alt="A printer printing my journey as a receipt: Greenpeace 2016, Mackenzie 2018, IT support 2021, Canada 2022, solo builds 2024, Ushuaia 2025, The Pitch 2026. Total: Varejo Consolidado, contract software engineer since October 2026, working with Expo, C#, .NET and Vue."></picture>
 
 <br>
 

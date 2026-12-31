@@ -75,33 +75,50 @@ const T = (x, y, s, size, fill, o = {}) => `<text x="${x}" y="${y}" font-size="$
 
 // ---------- the receipt: prints, tears off, prints again. The barcode is Code 39 and really scans ----------
 const C39 = { '*': 'nwnnwnwnn', N: 'nnnnwnnww', F: 'nnwnwwnnn', 3: 'wnwwnnnnn' };
-function barcode(txt, cx, y, h, n) {
+function barcode(txt, cx, y, h, n, ink) {
   let x = 0, out = '';
   for (const ch of `*${txt}*`) { [...C39[ch]].forEach((e, i) => { const w = e === 'w' ? n * 2.6 : n; if (i % 2 === 0) out += `<rect x="${x.toFixed(2)}" width="${w.toFixed(2)}" height="${h}"/>`; x += w; }); x += n; }
-  return `<g transform="translate(${(cx - x / 2).toFixed(1)} ${y})" fill="#111">${out}</g>`;
+  return `<g transform="translate(${(cx - x / 2).toFixed(1)} ${y})" fill="${ink}">${out}</g>`;
 }
-function receipt(id, x, y, slot) {
-  const W = 316, H = 428, L = 26, R = W - 26, ink = '#141414', mut = '#6b6b6b';
-  const row = (y, a, b) => T(L, y, a, 15, ink, { f: MONO }) + T(R, y, b, 15, ink, { f: MONO, a: 'end' });
-  const cut = y => `<path d="M${L} ${y}H${R}" stroke="#bbb" stroke-dasharray="4 4"/>`;
-  let teeth = `M0 0H${W}V${H}`; for (let i = W; i > 0; i -= 11.286) teeth += `l-5.643 8l-5.643 -8`; teeth += 'Z';
-  return `<style>
-.${id}p{animation:${id}p 14s -4s infinite}
-@keyframes ${id}p{0%{transform:translateY(-${H + 12}px);animation-timing-function:steps(17,end)}22%{transform:none}86%{transform:none;animation-timing-function:cubic-bezier(.5,0,.9,.4)}89%{transform:translateY(16px) rotate(1.6deg);opacity:1}97%,100%{transform:translateY(${H}px) rotate(9deg);opacity:0}}
-.${id}c{animation:${id}c 1s steps(1) infinite}@keyframes ${id}c{50%{opacity:0}}
-@media(prefers-reduced-motion:reduce){.${id}p,.${id}c{animation:none}}</style>
-<defs><clipPath id="${id}k"><rect x="-90" y="0" width="${W + 180}" height="${H + 70}"/></clipPath>
-<linearGradient id="${id}s" x2="0" y2="1"><stop stop-opacity=".28"/><stop offset="1" stop-opacity="0"/></linearGradient></defs>
-<g transform="translate(${x} ${y})">
-<rect x="-24" y="-17" width="${W + 48}" height="34" rx="17" fill="${slot}"/><rect x="-8" y="-3" width="${W + 16}" height="6" rx="3" fill="#000" opacity=".65"/>
-<g clip-path="url(#${id}k)"><g class="${id}p">
-<path d="${teeth}" fill="#fdfdfb"/>
-${T(W / 2, 48, 'Matheus Martinho', 21, ink, { f: MONO, w: 700, a: 'middle' })}${T(W / 2, 72, 'software engineer', 15, mut, { f: MONO, a: 'middle' })}
-${cut(94)}${row(122, 'Order', '0001')}${row(146, 'Opened', '05 Oct 2026')}${row(170, 'Client', 'Varejo Consolidado')}
-${cut(192)}${row(220, '1 backend', 'C#, .NET')}${row(244, '1 frontend', 'Vue')}${row(268, '1 engineer', 'São Paulo')}
-${cut(290)}${T(L, 320, 'Status', 17, ink, { f: MONO, w: 700 })}<text x="${R}" y="320" font-size="17" font-weight="700" text-anchor="end" font-family="${MONO}" fill="${ink}">still printing<tspan class="${id}c">_</tspan></text>
-${barcode('NF3', W / 2, 344, 44, 1.9)}${T(W / 2, 410, 'scan me', 13, mut, { f: MONO, a: 'middle' })}
-</g><rect width="${W}" height="16" fill="url(#${id}s)"/></g></g>`;
+// The printer, its shadow and the paper are my own artwork, the same three pieces as on my site.
+// Everything here is measured in pixels of that art and scaled as one group.
+const STEPS = [['Greenpeace', 2016], ['Mackenzie', 2018], ['IT support', 2021], ['Canada', 2022], ['Solo builds', 2024], ['Ushuaia', 2025], ['The Pitch', 2026]];
+function receipt(id, x, y, k) {
+  const W = 423, H = 758, TIP = 7, L = 30, R = W - 30, fs = 18.4, ink = '#2b2024', up = s => String(s).toUpperCase();
+  const t = (x, y, s, size, o = {}) => T(x, y, up(s), size, ink, { f: MONO, ls: +(size * .02).toFixed(2), ...o });
+  const cut = y => `<path d="M${L} ${y}H${R}" stroke="${ink}" stroke-opacity=".55" stroke-dasharray="4 3"/>`;
+  const adv = fs * .62, row = ([name, year], i) => {
+    const y = 172 + i * 37.7, s = `${String(i + 1).padStart(2, '0')} ${name}`;
+    return t(L, y, s, fs) + t(R, y, year, fs, { a: 'end' }) + `<path d="M${(L + s.length * adv + 9).toFixed(1)} ${y}H${(R - 4 * adv - 9).toFixed(1)}" stroke="${ink}" stroke-opacity=".5" stroke-width="1.4" stroke-dasharray="1.4 2.6"/>`;
+  };
+  // the paper leaves the slot narrow and opens to its full width: [height, left edge, right edge]
+  const edge = [[0, 14, 405], [6, 12.5, 406], [16, 11, 408], [31, 9, 410.5], [46, 7, 412], [76, 5, 415], [106, 3.4, 417], [146, 2.2, 419], [186, 1.4, 420], [346, .8, 421.4], [H + 200, .8, 421.4]];
+  const mouth = 'M' + [...edge.map(([y, , r]) => `${r} ${y}`), ...edge.map(([y, l]) => `${l} ${y}`).reverse()].join('L') + 'Z';
+  // one tug per line: move, stop for a blink, move again
+  const stops = [61, 153, 185, 298, 321, 375, 413, 450, 488, 526, 564, 601, 627, 664, 700, H], CYCLE = 22, DROP = 91;
+  const frames = sign => {
+    let at = 1, from = TIP, out = `0%,1%{transform:translateY(${sign * (TIP - H)}px);opacity:1}`;
+    for (const to of stops) { at += (to - from) / 250 / CYCLE * 100; out += `${at.toFixed(2)}%{transform:translateY(${sign * (to - H)}px)}`; at += .055 / CYCLE * 100; out += `${at.toFixed(2)}%{transform:translateY(${sign * (to - H)}px)}`; from = to; }
+    return out;
+  };
+  const home = sign => `96%{transform:translateY(${sign * (TIP - H)}px);opacity:0}98%,100%{transform:translateY(${sign * (TIP - H)}px);opacity:1}`;
+  const still = `${DROP}%{transform:none;opacity:1;animation-timing-function:cubic-bezier(.5,0,.9,.5)}`;
+  return `<style>.${id}p,.${id}s,.${id}u{animation:${id}p ${CYCLE}s ease-in-out -6s infinite}.${id}u{animation-name:${id}u}.${id}s{animation-name:${id}s}
+@keyframes ${id}p{${frames(1)}${still}94%{transform:translateY(130px);opacity:0}94.01%{transform:translateY(${TIP - H}px);opacity:0}${home(1)}}
+@keyframes ${id}s{${frames(1)}${still}92.5%{transform:none;opacity:0}94%{transform:none;opacity:0}94.01%{transform:translateY(${TIP - H}px);opacity:0}${home(1)}}
+@keyframes ${id}u{${frames(-1)}${still}94%{transform:none}94.01%{transform:translateY(${H - TIP}px)}100%{transform:translateY(${H - TIP}px);opacity:1}}
+@media(prefers-reduced-motion:reduce){.${id}p,.${id}s,.${id}u{animation:none}}</style>
+<defs><clipPath id="${id}m"><path d="${mouth}"/></clipPath><clipPath id="${id}w"><rect x="-68" y="0" width="552" height="${H}"/></clipPath>
+<linearGradient id="${id}f" gradientUnits="userSpaceOnUse" x2="0" y1="${H - 70}" y2="${H - 4}"><stop stop-color="#fff"/><stop offset="1" stop-color="#000"/></linearGradient><mask id="${id}e" maskUnits="userSpaceOnUse" x="-68" y="0" width="552" height="${H}"><rect x="-68" width="552" height="${H}" fill="url(#${id}f)"/></mask>
+<linearGradient id="${id}g" x2="0" y2="1"><stop stop-color="#18120e" stop-opacity=".62"/><stop offset=".1" stop-color="#18120e" stop-opacity=".16"/><stop offset=".34" stop-color="#18120e" stop-opacity=".05"/><stop offset="1" stop-color="#18120e" stop-opacity="0"/></linearGradient></defs>
+<g transform="translate(${x} ${y}) scale(${k})"><image href="${art('printer')}" width="552" height="895" style="filter:drop-shadow(0 16px 20px rgba(0,0,0,.3))"/>
+<g transform="translate(68 237)"><g class="${id}s"><g mask="url(#${id}e)"><g class="${id}u"><image href="${art('printer-shadow')}" x="-68" width="552" height="658"/></g></g></g>
+<g style="filter:drop-shadow(0 7px 8px rgba(0,0,0,.24))"><g clip-path="url(#${id}m)"><g class="${id}p"><g clip-path="url(#${id}w)"><image href="${art('printer-paper')}" y="${H - 1214}" width="${W}" height="1214"/></g>
+${t(W / 2, 79, 'Journey receipt', 24.3, { w: 700, a: 'middle', ls: 1.9 })}${t(W / 2, 106, 'not a tax document', 14.4, { a: 'middle', x: ' opacity=".75"' })}
+${cut(131)}${STEPS.map(row).join('')}${cut(437)}
+${t(L, 478, 'Total', fs)}${t(L, 514, 'Varejo Consolidado', 30.5, { w: 700, ls: 0 })}${t(L, 546, 'Expo · C# · .NET · Vue', fs)}${cut(573)}
+${barcode('NF3', W / 2, 608, 75, 2.6, ink)}${t(W / 2, 713, 'thank you, come again', 15.8, { a: 'middle' })}
+</g></g></g><g class="${id}s"><g clip-path="url(#${id}w)"><g class="${id}u"><g clip-path="url(#${id}m)"><rect width="${W}" height="40" fill="url(#${id}g)"/></g></g></g></g></g></g>`;
 }
 
 // ---------- off the clock: four small loops ----------
@@ -163,7 +180,7 @@ const images = {
 <g class="bh"><image href="${art('sticker')}" x="352" y="20" width="176" height="176"/></g><g font-family="${SYS}">${T(440, 306, 'Matheus Martinho', 92, ink, { w: 700, a: 'middle', ls: -4.2 })}${T(440, 366, 'I take ideas off the page.', 34, mut, { w: 500, a: 'middle', ls: -.6 })}</g>`);
   },
   work() {
-    return svg(880, 510, 'Working with Varejo Consolidado as a contract software engineer since October 2026. C#, .NET and Vue.', `<g style="filter:drop-shadow(0 14px 22px rgba(0,0,0,.22))">${receipt('br', 34, 34, '#26282c')}</g><g font-family="${SYS}">${T(440, 186, 'Varejo', 62, ink, { w: 700, ls: -2.4 })}${T(440, 250, 'Consolidado', 62, ink, { w: 700, ls: -2.4 })}${T(442, 304, 'Contract software engineer,', 25, mut)}${T(442, 338, 'since October 2026.', 25, mut)}</g>`);
+    return svg(880, 776, 'A receipt coming out of a printer, one line per step of my journey: Greenpeace 2016, Mackenzie 2018, IT support 2021, Canada 2022, solo builds 2024, Ushuaia 2025, The Pitch 2026. Total: Varejo Consolidado, contract software engineer since October 2026. Expo, C#, .NET and Vue.', `${receipt('br', 24, 14, .74)}<g font-family="${SYS}">${T(486, 340, 'Varejo', 62, ink, { w: 700, ls: -2.4 })}${T(486, 404, 'Consolidado', 62, ink, { w: 700, ls: -2.4 })}${T(488, 458, 'Contract software engineer,', 25, mut)}${T(488, 492, 'since October 2026.', 25, mut)}</g>`);
   },
   stack() {
     const g = [['Every day', ['C#, .NET, Vue,', 'TypeScript, React Native']], ['Also', ['Node, Expo,', 'PostgreSQL, Supabase']], ['Copilot', ['Claude']]];
