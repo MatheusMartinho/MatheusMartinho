@@ -180,7 +180,7 @@ const images = {
 <g class="bh"><image href="${art('sticker')}" x="352" y="20" width="176" height="176"/></g><g font-family="${SYS}">${T(440, 306, 'Matheus Martinho', 92, ink, { w: 700, a: 'middle', ls: -4.2 })}${T(440, 366, 'I take ideas off the page.', 34, mut, { w: 500, a: 'middle', ls: -.6 })}</g>`);
   },
   work() {
-    return svg(880, 400, 'A receipt coming out of a printer, one line per step of my journey: Greenpeace 2016, Mackenzie 2018, IT support 2021, Canada 2022, solo builds 2024, Ushuaia 2025, The Pitch 2026. Total: Varejo Consolidado, contract software engineer since October 2026. Expo, C#, .NET and Vue.', `${receipt('br', 56, 8, .38)}<g font-family="${SYS}">${T(352, 158, 'Varejo', 62, ink, { w: 700, ls: -2.4 })}${T(352, 222, 'Consolidado', 62, ink, { w: 700, ls: -2.4 })}${T(354, 274, 'Contract software engineer,', 25, mut)}${T(354, 308, 'since October 2026.', 25, mut)}</g>`);
+    return svg(880, 484, 'A receipt coming out of a printer, one line per step of my journey: Greenpeace 2016, Mackenzie 2018, IT support 2021, Canada 2022, solo builds 2024, Ushuaia 2025, The Pitch 2026. Total: Varejo Consolidado, contract software engineer since October 2026. Expo, C#, .NET and Vue.', `${receipt('br', 48, 10, .46)}<g font-family="${SYS}">${T(384, 200, 'Varejo', 62, ink, { w: 700, ls: -2.4 })}${T(384, 264, 'Consolidado', 62, ink, { w: 700, ls: -2.4 })}${T(386, 317, 'Contract software engineer,', 25, mut)}${T(386, 351, 'since October 2026.', 25, mut)}</g>`);
   },
   stack() {
     const g = [['Every day', ['C#, .NET, Vue,', 'TypeScript, React Native']], ['Also', ['Node, Expo,', 'PostgreSQL, Supabase']], ['Copilot', ['Claude']]];
@@ -223,7 +223,7 @@ let stats;
   if (process.argv.includes("--fetch")) await refresh();
   stats = readJson(STATS);
   const files = {
-    hero: images.hero(), receipt: images.work(), pitch: images.pitch(), stack: images.stack(), road: images.road(), clock: images.clock(), oss: images.oss(), year: images.year(),
+    hero: images.hero(), printer: images.work(), pitch: images.pitch(), stack: images.stack(), road: images.road(), clock: images.clock(), oss: images.oss(), year: images.year(),
     "link-app-store": images.link("App Store", 139), "link-google-play": images.link("Google Play", 164),
     "link-email": images.link("Email", 82), "link-linkedin": images.link("LinkedIn", 128), "link-instagram": images.link("Instagram", 142), "link-site": images.link("Site", 51),
   };
