@@ -96,7 +96,7 @@ function barcode(txt, cx, y, h, n, ink) {
 }
 // The printer, its shadow and the paper are my own artwork, the same three pieces as on my site.
 // Everything here is measured in pixels of that art and scaled as one group.
-const STEPS = [['Greenpeace', 2016], ['Mackenzie', 2018], ['IT support', 2021], ['Canada', 2022], ['Solo builds', 2024], ['Ushuaia', 2025], ['The Pitch', 2026]];
+const STEPS = [['Greenpeace', 2016], ['Mackenzie', 2019], ['IT support', 2021], ['Canada', 2022], ['Solo builds', 2024], ['Ushuaia', 2025], ['The Pitch', 2026]];
 function receipt(id, x, y, k) {
   const W = 423, H = 758, TIP = 7, L = 30, R = W - 30, fs = 23.5, ink = '#2b2024', up = s => String(s).toUpperCase();
   const t = (x, y, s, size, o = {}) => T(x, y, up(s), size, ink, { f: MONO, ls: +(size * .02).toFixed(2), ...o });
@@ -139,7 +139,7 @@ ${barcode('NF3', W / 2, 608, 75, 2.6, ink)}${t(W / 2, 713, 'thank you, come agai
 const phone = (id, n, x, y, w, edge = '#6d4a55') => { const h = w * 2.1737, r = w * .13, b = w * .034; return `<g transform="translate(${x} ${y})"><rect x="${-b}" y="${-b}" width="${w + 2 * b}" height="${h + 2 * b}" rx="${r + b}" fill="#08080a" stroke="${edge}" stroke-width="1.6"/><clipPath id="${id}"><rect width="${w}" height="${h}" rx="${r}"/></clipPath><image href="${art(n)}" width="${w}" height="${h}" preserveAspectRatio="xMidYMid slice" clip-path="url(#${id})"/></g>`; };
 
 // The book spreads, photographed from the 3D pop-up book on the site. [file, year, caption]
-const BOOK = [[0, '', 'Every page pops up'], [1, 2016, 'First job, at Greenpeace'], [2, 2018, 'Computer Science at Mackenzie'], [3, 2021, 'IT support'], [4, 2022, 'Vancouver, then the Rockies'], [5, 2024, 'Three builds of my own'], [6, 2025, 'Patagonia, down to Ushuaia'], [8, 2026, 'Contractor at Varejo Consolidado']];
+const BOOK = [[0, '', 'Every page pops up'], [1, 2016, 'First job, at Greenpeace'], [2, 2019, 'Computer Science at Mackenzie'], [3, 2021, 'IT support'], [4, 2022, 'Vancouver, then the Rockies'], [5, 2024, 'Three builds of my own'], [6, 2025, 'Puerto Varas, then down to Ushuaia'], [8, 2026, 'Contractor at Varejo Consolidado']];
 // One record per project that merged a pull request, with the sleeve I made for it.
 const RECORDS = { 'Kodus': 'kodus', 'Evolution API': 'evolution', 'Storyblok': 'storyblok', 'Open Food Facts': 'openfood', 'Backstage': 'backstage', 'Excalidraw': 'excalidraw', 'VTEX': 'vtex', 'Dynatrace': 'dynatrace', 'Anthropic': 'anthropic', 'Apple': 'swift', 'Nature Conservancy': 'animl' };
 
