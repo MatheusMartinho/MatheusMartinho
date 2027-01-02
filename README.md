@@ -1,58 +1,4 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MatheusMartinho/MatheusMartinho/main/assets/hero-dark.svg"><img src="https://raw.githubusercontent.com/MatheusMartinho/MatheusMartinho/main/assets/hero-light.svg" width="100%" alt="Matheus Martinho. I take ideas off the page."></picture>
-
-I'm Matheus, a software engineer from São Paulo. I like owning the whole thing: the design, the app, the API, the database, and the support reply at 2am.
-
-These days I work with Varejo Consolidado. On my own, I took [The Pitch](#my-own-app) from an empty repo to the App Store and Google Play in three and a half months.
-
-I use AI every day. It types faster than me; I decide what stays.
-
-<br>
-
-### Work
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MatheusMartinho/MatheusMartinho/main/assets/printer-dark.svg"><img src="https://raw.githubusercontent.com/MatheusMartinho/MatheusMartinho/main/assets/printer-light.svg" width="100%" alt="A printer printing my journey as a receipt: Greenpeace 2016, Mackenzie 2018, IT support 2021, Canada 2022, solo builds 2024, Ushuaia 2025, The Pitch 2026. Total: Varejo Consolidado, contract software engineer since October 2026, working with Expo, C#, .NET and Vue."></picture>
-
-<br>
-
-### My own app
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MatheusMartinho/MatheusMartinho/main/assets/pitch-dark.svg"><img src="https://raw.githubusercontent.com/MatheusMartinho/MatheusMartinho/main/assets/pitch-light.svg" width="100%" alt="The Pitch, my football app, live on the App Store and Google Play: three screens of the app above its current number of stadium check-ins, fans and predictions"></picture>
-
-Three and a half months, one developer: product, design, React Native, Postgres, and a geofence that catches people checking in from the couch.
-
-<a href="https://apps.apple.com/br/app/the-pitch/id6759470434"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MatheusMartinho/MatheusMartinho/main/assets/link-app-store-dark.svg"><img src="https://raw.githubusercontent.com/MatheusMartinho/MatheusMartinho/main/assets/link-app-store-light.svg" width="142" alt="The Pitch on the App Store"></picture></a>&nbsp;&nbsp;&nbsp;<a href="https://play.google.com/store/apps/details?id=com.matheusdev.thepitch"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MatheusMartinho/MatheusMartinho/main/assets/link-google-play-dark.svg"><img src="https://raw.githubusercontent.com/MatheusMartinho/MatheusMartinho/main/assets/link-google-play-light.svg" width="162" alt="The Pitch on Google Play"></picture></a>
-
-<br>
-
-### Stack
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MatheusMartinho/MatheusMartinho/main/assets/stack-dark.svg"><img src="https://raw.githubusercontent.com/MatheusMartinho/MatheusMartinho/main/assets/stack-light.svg" width="100%" alt="Every day: C#, .NET, Vue, TypeScript, React Native. Also: Node, Expo, PostgreSQL, Supabase. Copilot: Claude."></picture>
-
-<br>
-
-### The long way round
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MatheusMartinho/MatheusMartinho/main/assets/road-dark.svg"><img src="https://raw.githubusercontent.com/MatheusMartinho/MatheusMartinho/main/assets/road-light.svg" width="100%" alt="Three years in Canada, then a backpack. A hiker walks from São Paulo to Vancouver, Jasper, Puerto Varas and Ushuaia, and keeps going towards Vienna."></picture>
-
-I lived in Canada for three years. First Vancouver, in a web development program where something usable had to go live every single week. Then seven months working at a chalet in Jasper, up in the Rockies. That's where my English comes from, and the habit of shipping weekly.
-
-Later I put a backpack on. I worked the front desk of a hostel in Puerto Varas, which is tech support with a different name: someone arrives with a problem, in another language, and you solve it now. Then the road south, all the way to Ushuaia.
-
-<br>
-
-### Off the clock
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MatheusMartinho/MatheusMartinho/main/assets/clock-dark.svg"><img src="https://raw.githubusercontent.com/MatheusMartinho/MatheusMartinho/main/assets/clock-light.svg" width="100%" alt="Chess, opening with the knight. Sailing, when there is wind. Long runs around São Paulo. Photography in Jasper, at 30 below zero."></picture>
-
-Also a terrace football fan and a film nerd. Reading Jung's *Man and His Symbols*. Learning German for Vienna. It's going. Slowly.
-
-<br>
-
-### Open source
-
-Fixes for projects I use and admire.
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MatheusMartinho/MatheusMartinho/main/assets/oss-dark.svg"><img src="https://raw.githubusercontent.com/MatheusMartinho/MatheusMartinho/main/assets/oss-light.svg" width="100%" alt="Projects that merged my pull requests, followed by the ones still reviewing them. The full list, with links, is right below."></picture>
+<p><a href="https://matheusmartinho.dev"><img src="https://raw.githubusercontent.com/MatheusMartinho/MatheusMartinho/main/assets/hero.svg" width="100%" align="top" alt="Hi! I'm Matheus Moura Martinho and I take ideas off the page. Software engineer in São Paulo. I like owning the whole thing: the design, the app, the API, the database and the support reply at 2am."></a><a href="https://matheusmartinho.dev/#jobs"><img src="https://raw.githubusercontent.com/MatheusMartinho/MatheusMartinho/main/assets/work.svg" width="100%" align="top" alt="Right now: Varejo Consolidado, contract software engineer since October 2026. Expo up front, C# and .NET behind it. A printer prints my journey as a receipt: Greenpeace 2016, Mackenzie 2018, IT support 2021, Canada 2022, solo builds 2024, Ushuaia 2025, The Pitch 2026."></a><a href="https://matheusmartinho.dev/#jobs"><img src="https://raw.githubusercontent.com/MatheusMartinho/MatheusMartinho/main/assets/journey.svg" width="100%" align="top" alt="My journey as a pop-up book: Greenpeace in 2016, Computer Science at Mackenzie in 2018, IT support in 2021, Vancouver and the Rockies in 2022, three builds of my own in 2024, Patagonia in 2025 and Varejo Consolidado in 2026."></a><a href="https://matheusmartinho.dev/#projects"><img src="https://raw.githubusercontent.com/MatheusMartinho/MatheusMartinho/main/assets/pitch.svg" width="100%" align="top" alt="The Pitch, a passport for football fans. I took it from an empty repo to both app stores on my own, in three and a half months. Three screens of the app above its current number of stadium check-ins, fans and predictions."></a><a href="https://apps.apple.com/br/app/the-pitch/id6759470434"><img src="https://raw.githubusercontent.com/MatheusMartinho/MatheusMartinho/main/assets/store-apple.svg" width="50%" align="top" alt="The Pitch on the App Store"></a><a href="https://play.google.com/store/apps/details?id=com.matheusdev.thepitch"><img src="https://raw.githubusercontent.com/MatheusMartinho/MatheusMartinho/main/assets/store-google.svg" width="50%" align="top" alt="The Pitch on Google Play"></a><a href="https://matheusmartinho.dev/#about"><img src="https://raw.githubusercontent.com/MatheusMartinho/MatheusMartinho/main/assets/stack.svg" width="100%" align="top" alt="What do I use every day? C# and .NET, Expo and React Native, TypeScript, Vue and Node, Claude. I also speak Next.js, Supabase, Tailwind, Python, PostgreSQL, Vercel, Git, Cursor and Jupyter."></a><a href="https://matheusmartinho.dev/#opensource"><img src="https://raw.githubusercontent.com/MatheusMartinho/MatheusMartinho/main/assets/oss.svg" width="100%" align="top" alt="Open source: problems I solved in other people's code. A record plays for each project that merged my pull requests. The full list, with links, is below."></a><a href="https://matheusmartinho.dev/frames"><img src="https://raw.githubusercontent.com/MatheusMartinho/MatheusMartinho/main/assets/frames.svg" width="100%" align="top" alt="Frames, the photos I take along the way: Patagonia, Vancouver, Alberta and sailing in São Paulo."></a><a href="https://matheusmartinho.dev/stats"><img src="https://raw.githubusercontent.com/MatheusMartinho/MatheusMartinho/main/assets/year.svg" width="100%" align="top" alt="My GitHub contributions over the last twelve months, one bar per week."></a><a href="https://matheusmartinho.dev/#contact"><img src="https://raw.githubusercontent.com/MatheusMartinho/MatheusMartinho/main/assets/talk.svg" width="100%" align="top" alt="So, what now? Let's talk about products, engineering, open source, football or film."></a><a href="https://matheusmartinho.dev"><img src="https://raw.githubusercontent.com/MatheusMartinho/MatheusMartinho/main/assets/link-site.svg" width="50%" align="top" alt="My site"></a><a href="mailto:matmouramartinho@gmail.com"><img src="https://raw.githubusercontent.com/MatheusMartinho/MatheusMartinho/main/assets/link-email.svg" width="50%" align="top" alt="Email"></a><a href="https://linkedin.com/in/matheus-moura-martinho-8630091b3"><img src="https://raw.githubusercontent.com/MatheusMartinho/MatheusMartinho/main/assets/link-linkedin.svg" width="50%" align="top" alt="LinkedIn"></a><a href="https://instagram.com/matmoura"><img src="https://raw.githubusercontent.com/MatheusMartinho/MatheusMartinho/main/assets/link-instagram.svg" width="50%" align="top" alt="Instagram"></a></p>
 
 <details>
 <summary><b>Every pull request, with links</b></summary>
@@ -84,15 +30,3 @@ Fixes for projects I use and admire.
 <!-- oss:end -->
 
 </details>
-
-<br>
-
-### Last twelve months
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MatheusMartinho/MatheusMartinho/main/assets/year-dark.svg"><img src="https://raw.githubusercontent.com/MatheusMartinho/MatheusMartinho/main/assets/year-light.svg" width="100%" alt="My GitHub contributions over the last twelve months, one bar per week"></picture>
-
-<br>
-
-### Say hi
-
-<a href="mailto:matmouramartinho@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MatheusMartinho/MatheusMartinho/main/assets/link-email-dark.svg"><img src="https://raw.githubusercontent.com/MatheusMartinho/MatheusMartinho/main/assets/link-email-light.svg" width="95" alt="Email"></picture></a>&nbsp;&nbsp;&nbsp;<a href="https://linkedin.com/in/matheus-moura-martinho-8630091b3"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MatheusMartinho/MatheusMartinho/main/assets/link-linkedin-dark.svg"><img src="https://raw.githubusercontent.com/MatheusMartinho/MatheusMartinho/main/assets/link-linkedin-light.svg" width="133" alt="LinkedIn"></picture></a>&nbsp;&nbsp;&nbsp;<a href="https://instagram.com/matmoura"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MatheusMartinho/MatheusMartinho/main/assets/link-instagram-dark.svg"><img src="https://raw.githubusercontent.com/MatheusMartinho/MatheusMartinho/main/assets/link-instagram-light.svg" width="144" alt="Instagram"></picture></a>&nbsp;&nbsp;&nbsp;<a href="https://matheusmartinho.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MatheusMartinho/MatheusMartinho/main/assets/link-site-dark.svg"><img src="https://raw.githubusercontent.com/MatheusMartinho/MatheusMartinho/main/assets/link-site-light.svg" width="70" alt="My site"></picture></a>
